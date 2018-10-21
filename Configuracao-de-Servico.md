@@ -2,7 +2,7 @@
 
 Para a criação de um **serviço** no Moodle diversos passos devem ser relizados.
 
-##  Criação de Papel para Web Service
+## Criação de Papel para Web Service
 
 O passo inicial é a criação de um novo papel para o web service da Ferramenta MoonoTeX, conforme figura abaixo.
 
@@ -50,6 +50,6 @@ A seguir deve-se criar um usuário, a ser usado pelo web service da ferramenta d
 
 ## Vincular o papel ao usuário do webservice de TCC
 
-Em seguida deve-se vinclular o [papel](#Criação de Papel para Web Service) ao [usuário](#Criação de Usuário para Web Service), criados anteriormente.
+Em seguida deve-se vincular o [papel](#criação-de-Papel-para-Web-Service) ao [usuário](#criação-de-usuário-para web-service), criados anteriormente.
 
 ![TccWebServiceConfiguracaoServicoVincularUsuarioPapel](./img/TccWebServiceConfiguracaoServicoVincularUsuarioPapel.png)
