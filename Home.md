@@ -12,9 +12,8 @@ O arquivo gerado é em formato PDF, com links para os capítulos, referências e
 
 O contexto de uso é diferenciado conforme papel do usuário do Moodle na ferramenta, podendo variar entre Estudante, Orientador e Coordenador. 
 
-* [Funcionalidades](Funcionalidades.md)
+* [Funcionalidades](Funcionalidades)
 * Instalação da Ferramenta
-* [Configuração do Moodle](Configuracao%20do%20Moodle.md)
+* [Configuração do Moodle](Configuracao%20do%20Moodle)
 * Desenvolvimento Colaborativo
-* [teste1](teste1)
 
