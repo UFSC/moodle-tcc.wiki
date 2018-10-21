@@ -73,13 +73,13 @@ Os seguintes protocolos devem estar ativos:
 
 ### Disponibilização de um serviço específico
 
-O terceiro passo será a [configuração do serviço](TccConfiguracaoServico.md) de acesso de informações da ferramenta de TCC ao Moodle.
+O terceiro passo será a [configuração do serviço](Configuracao%20de%20Servico.md) de acesso de informações da ferramenta de TCC ao Moodle.
 
 O plugin **local/wstcc** fará a disponibilização da funções descritas abaixo:
 
 ![TccWebServiceConfiguracaoServicoFuncoes](./img/TccWebServiceConfiguracaoServicoFuncoes.png)
 
-* [Configuração de Serviço](TccConfiguracaoServico.md)
+* [Configuração de Serviço](Configuracao%20de%20Servico.md)
 
 Após a criação e vinculação do [papel](#Criação de Papel para Web Service) ao [usuário](#Criação de Usuário para Web Service) para 
 web service da Ferramenta de TCC, deve-se informar o usuário a ser autorizado para o acesso ao web service de TCC.   
