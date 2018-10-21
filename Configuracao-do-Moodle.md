@@ -2,14 +2,13 @@
 
 **Conteúdo**
 
-- [Configuração do Moodle para a Ferramenta de TCC - MoonoTeX](#configuração-do-moodle-para-a-ferramenta-de-tcc---moonotex)
-  * [Componentes do Moodle para a ferramenta de TCC](#componentes-do-moodle-para-a-ferramenta-de-tcc)
-  * [Liberação de serviços do Moodle](#liberação-de-serviços-do-moodle)
-    + [Habilitar web services](#habilitar-web-services)
-    + [Ativar protocolos para web service](#ativar-protocolos-para-web-service)
-    + [Disponibilização de um serviço específico](#disponibilização-de-um-serviço-específico)
-    + [Criação de Token para o web service](#criação-de-token-para-o-web-service)
-  * [Configuração da atividade de LTI](#configuração-da-atividade-de-lti)
+* [Componentes do Moodle para a ferramenta de TCC](#componentes-do-moodle-para-a-ferramenta-de-tcc)
+* [Liberação de serviços do Moodle](#liberação-de-serviços-do-moodle)
+  + [Habilitar web services](#habilitar-web-services)
+  + [Ativar protocolos para web service](#ativar-protocolos-para-web-service)
+  + [Disponibilização de um serviço específico](#disponibilização-de-um-serviço-específico)
+  + [Criação de Token para o web service](#criação-de-token-para-o-web-service)
+* [Configuração da atividade de LTI](#configuração-da-atividade-de-lti)
 
 ## Componentes do Moodle para a ferramenta de TCC
 
