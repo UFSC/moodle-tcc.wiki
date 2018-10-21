@@ -1,5 +1,16 @@
 # Configuração do Moodle para a Ferramenta de TCC - MoonoTeX
 
+**Conteúdo**
+
+- [Configuração do Moodle para a Ferramenta de TCC - MoonoTeX](#configura--o-do-moodle-para-a-ferramenta-de-tcc---moonotex)
+  * [Componentes do Moodle para a ferramenta de TCC](#componentes-do-moodle-para-a-ferramenta-de-tcc)
+  * [Liberação de serviços do Moodle](#libera--o-de-servi-os-do-moodle)
+    + [Habilitar web services](#habilitar-web-services)
+    + [Ativar protocolos para web service](#ativar-protocolos-para-web-service)
+    + [Disponibilização de um serviço específico](#disponibiliza--o-de-um-servi-o-espec-fico)
+    + [Criação de Token para o web service](#cria--o-de-token-para-o-web-service)
+  * [Configuração da atividade de LTI](#configura--o-da-atividade-de-lti)
+
 ## Componentes do Moodle para a ferramenta de TCC
 
 Para o funcionamento de ferramenta de TCC no Moodle os seguintes componentes devem ser instalados no Moodle:
@@ -102,5 +113,24 @@ Em seguida adicionar um novo token:
 
 ![TccWebServiceConfiguracaoServicoExternoCriarToken](./img/TccWebServiceConfiguracaoServicoExternoCriarToken.png)
 
+## Configuração da atividade de LTI
 
-## Continua... 
+Para ter acesso à ferramenta de TCC será necessário criar uma atividade de LTI, clicando no link "Adicionar uma atividade ou recurso".
+
+![TccWebServiceConfiguracaoLtiEditaAtividade](./img/TccWebServiceConfiguracaoLtiEditaAtividade.png)
+
+Ao solicitar a adição de uma atividade a tela abaixo será apresentada e uma atividade LTI deve ser selecionada.
+
+![TccWebServiceConfiguracaoLtiAdicionaAtividade](./img/TccWebServiceConfiguracaoLtiAdicionaAtividade.png)
+
+Assim que a atividade LTI for adicionada ao curso, a tela abixo será apresentada e deve-se configurar o "Tipo de ferramenta externa", clicando-se no ícone "+".
+
+![TccWebServiceConfiguracaoLtiEditaAtividadeDadosCriacao](./img/TccWebServiceConfiguracaoLtiEditaAtividadeDadosCriacao.png)
+
+Os dados contidos nesta tela deverão ser fornecidos pela equipe de T.I. que realizou a instalação da Ferramenta de TCC. 
+
+![TccWebServiceConfiguracaoLtiEditaAtividadeDadosLtiConfig](./img/TccWebServiceConfiguracaoLtiEditaAtividadeDadosLtiConfig.png)
+
+Ao final deste passo é fundamental que haja um "Tipo de ferramenta externa" declarado e as configurações de privacidade devidamente configurado, conforme a imagem a seguir. 
+
+![TccWebServiceConfiguracaoLtiEditaAtividadeDados](./img/TccWebServiceConfiguracaoLtiEditaAtividadeDados.png)
