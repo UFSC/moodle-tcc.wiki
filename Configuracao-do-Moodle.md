@@ -73,7 +73,7 @@ Os seguintes protocolos devem estar ativos:
 
 ### Disponibilização de um serviço específico
 
-O terceiro passo será a [configuração do serviço](Configuracao%20de%20Servico.md) de acesso de informações da ferramenta de TCC ao Moodle.
+O terceiro passo será a [configuração do serviço](Configuracao-de-Servico) de acesso de informações da ferramenta de TCC ao Moodle.
 
 O plugin **local/wstcc** fará a disponibilização da funções descritas abaixo:
 
