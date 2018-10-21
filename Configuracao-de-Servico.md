@@ -50,6 +50,6 @@ A seguir deve-se criar um usuário, a ser usado pelo web service da ferramenta d
 
 ## Vincular o papel ao usuário do webservice de TCC
 
-Em seguida deve-se vincular o [papel](#criação-de-Papel-para-Web-Service) ao [usuário](#criação-de-usuário-para web-service), criados anteriormente.
+Em seguida deve-se vincular o [papel](#criação-de-papel-para-web-service) ao [usuário](#criação-de-usuário-para web-service), criados anteriormente.
 
 ![TccWebServiceConfiguracaoServicoVincularUsuarioPapel](./img/TccWebServiceConfiguracaoServicoVincularUsuarioPapel.png)
