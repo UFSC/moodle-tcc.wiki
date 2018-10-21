@@ -81,12 +81,12 @@ O plugin **local/wstcc** fará a disponibilização da funções descritas abaix
 
 * [Configuração de Serviço](Configuracao-de-Servico)
 
-Após a criação e vinculação do [papel](#configuracao-de-servico#criação-de-papel-para-web-service) ao [usuário](#criação-de-usuário-para-web-service)[newtab] para 
+Após a criação e vinculação do [papel](configuracao-de-servico#criação-de-papel-para-web-service) ao [usuário](configuracao-de-servico#criação-de-usuário-para-web-service)[newtab] para 
 web service da Ferramenta de TCC, deve-se informar o usuário a ser autorizado para o acesso ao web service de TCC.   
 
 ![TccWebServiceConfiguracaoServicoExternoLista](./img/TccWebServiceConfiguracaoServicoExternoLista.png)
 
-Ao clicar no link "Usuários autorizados", da tela anterior, deve-se selecionar o [usuário](#criação-de-usuário-para-web-service) "webservice tcc":
+Ao clicar no link "Usuários autorizados", da tela anterior, deve-se selecionar o [usuário](configuracao-de-servico##criação-de-usuário-para-web-service) "webservice tcc":
 
 ![TccWebServiceConfiguracaoServicoExternoUsuarioAutorizado](./img/TccWebServiceConfiguracaoServicoExternoUsuarioAutorizado.png)
 
