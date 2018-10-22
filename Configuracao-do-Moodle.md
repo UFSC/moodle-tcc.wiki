@@ -3,6 +3,16 @@
 **Conteúdo**
 
 * [Componentes do Moodle para a ferramenta de TCC](#componentes-do-moodle-para-a-ferramenta-de-tcc)
+* [Configuração dos Componentes](Configuracao-dos-Componentes)
+  + [local/tutores](Configuracao-dos-Componentes#local/tutores)
+    * [Copiar Papéis](Configuracao-dos-Componentes#copiar-papéis)
+    * [Configuração dos grupos de Tutoria e Orientação](Configuracao-dos-Componentes#configuração-dos-grupos-de-tutoria-e-orientação)
+  + [local/relationship](Configuracao-dos-Componentes#local/relationship)
+    * [Criar cohorts](Configuracao-dos-Componentes#criar-cohorts)
+    * [Criar relacionamentos](Configuracao-dos-Componentes#criar-relacionamentos)
+  + [enrol/relationship](Configuracao-dos-Componentes#enrol/relationship)
+    * [Configuração do plugin](Configuracao-dos-Componentes#configuração-do-plugin)
+    * [Método de inscrição no Curso](Configuracao-dos-Componentes#método-de-inscrição-no-curso)
 * [Liberação de serviços do Moodle](#liberação-de-serviços-do-moodle)
   + [Habilitar web services](#habilitar-web-services)
   + [Ativar protocolos para web service](#ativar-protocolos-para-web-service)
@@ -12,13 +22,13 @@
 
 ## Componentes do Moodle para a ferramenta de TCC
 
-Para o funcionamento de ferramenta de TCC no Moodle os seguintes componentes devem ser instalados no Moodle:
+Para o funcionamento de ferramenta de TCC no ambiente Moodle os seguintes componentes devem ser instalados:
 
-* local/relationship
-* enrol/relationship
-* local/tutores
-* webservice/soapfda
-* local/wstcc
+* [local/relationship](https://github.com/UFSC/moodle-local-relationship)
+* [enrol/relationship](https://github.com/UFSC/moodle-enrol-relationship)
+* [local/tutores](https://github.com/UFSC/moodle-local-tutores)
+* [webservice/soapfda](https://github.com/UFSC/moodle-webservice_soapfda)
+* [local/wstcc](https://github.com/UFSC/moodle-local-wstcc)
 
 Os comandos para adicionar estes componentes no Moodle são (no diretório raiz do Moodle):
 
@@ -34,8 +44,8 @@ git submodule update
 
 Os componentes a seguir não não obrigatórios, mas auxiliarão no gerenciamento do curso:
 
-* report/unasus
-* local/report_config
+* [report/unasus](https://github.com/UFSC/moodle-report-unasus)
+* [local/report_config](https://github.com/UFSC/moodle-local-report_config)
 
 Os comandos para adicionar estes componentes no Moodle são (no diretório raiz do Moodle):
 
