@@ -16,8 +16,8 @@
 ### Copiar Papéis
 Inicialmente deve-se criar novos papéis para os três novos tipos de perfil de usuário:
   * [Tutor](./papeis/tutor.xml)
-  * [Orientador](./papeis/tutor.xml)
-  * [Coordenador de AVEA](./papeis/tutor.xml)
+  * [Orientador](./papeis/orientador.xml)
+  * [Coordenador de AVEA](./papeis/coordavea.xml)
 
 O links da lista acima contém os arquivos de papéis que poderão ser importados no Moodle.
 

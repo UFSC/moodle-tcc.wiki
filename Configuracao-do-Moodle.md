@@ -30,6 +30,10 @@ Para o funcionamento de ferramenta de TCC no ambiente Moodle os seguintes compon
 * [webservice/soapfda](https://github.com/UFSC/moodle-webservice_soapfda)
 * [local/wstcc](https://github.com/UFSC/moodle-local-wstcc)
 
+**Observação**: É importante adicionar os novos papéis: [Copiar Papéis](#copiar-papéis)
+antes de adicionar os componentes, pois eles serão solicitados para a configuração 
+dos novos componentes. 
+
 Os comandos para adicionar estes componentes no Moodle são (no diretório raiz do Moodle):
 
 ```bash
