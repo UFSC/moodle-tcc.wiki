@@ -27,7 +27,6 @@ Para o funcionamento de ferramenta de TCC no ambiente Moodle os seguintes compon
 * [local/relationship](https://github.com/UFSC/moodle-local-relationship)
 * [enrol/relationship](https://github.com/UFSC/moodle-enrol-relationship)
 * [local/tutores](https://github.com/UFSC/moodle-local-tutores)
-* [webservice/soapfda](https://github.com/UFSC/moodle-webservice_soapfda)
 * [local/wstcc](https://github.com/UFSC/moodle-local-wstcc)
 
 **Observação**: É importante adicionar os novos papéis: [Copiar Papéis](#copiar-papéis)
@@ -40,7 +39,6 @@ Os comandos para adicionar estes componentes no Moodle são (no diretório raiz 
 git submodule add https://github.com/UFSC/moodle-local-relationship.git local/relationship
 git submodule add https://github.com/UFSC/moodle-enrol-relationship enrol/relationship
 git submodule add https://github.com/UFSC/moodle-local-tutores.git local/tutores
-git submodule add https://github.com/UFSC/moodle-webservice_soapfda.git webservice/soapfda
 git submodule add https://github.com/UFSC/moodle-local-wstcc.git local/wstcc
 git submodule init
 git submodule update
