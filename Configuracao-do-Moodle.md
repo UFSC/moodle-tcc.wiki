@@ -62,11 +62,13 @@ git submodule update
 
 ## Patch de LTI para passar papéis
 
-Aplicar o Patch de LTI para que os papéis do M oodle seja passados para a 
-ferramenta de TCC 
+Aplicar o Patch de LTI para que os papéis do M oodle seja passados para a
+ferramenta de TCC
 
-[Patch LTI para o Moodle 3.0](./arquivos/lti-patch-moodle-3.0.patch)
-[Patch LTI para o Moodle 3.5](./arquivos/lti-patch-moodle-3.5.patch)
+Patches disponíveis:
+
+* [Patch LTI para o Moodle 3.0](./arquivos/lti-patch-moodle-3.0.patch)
+* [Patch LTI para o Moodle 3.5](./arquivos/lti-patch-moodle-3.5.patch)
 
 ```bash
 cd moodle/mod/lti

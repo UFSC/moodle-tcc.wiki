@@ -42,6 +42,7 @@ utilizar este material para uma visão geral de cada segmento de utilização.
 * [Configuração do Moodle](Configuracao%20do%20Moodle)
   - [Componentes do Moodle para a ferramenta de TCC](Configuracao%20do%20Moodle#componentes-do-moodle-para-a-ferramenta-de-tcc)
   - [Configuração dos Componentes](Configuracao-dos-Componentes)
+  - [Patch de LTI para passar papéis](Configuracao%20do%20Moodle#Patch-de-LTI-para-passar-papéis)
   - [Liberação de serviços do Moodle](Configuracao%20do%20Moodle#liberação-de-serviços-do-moodle)
     * [Habilitar web services](Configuracao%20do%20Moodle#habilitar-web-services)
     * [Ativar protocolos para web service](Configuracao%20do%20Moodle#ativar-protocolos-para-web-service)
