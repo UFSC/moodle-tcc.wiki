@@ -13,6 +13,7 @@
   + [enrol/relationship](Configuracao-dos-Componentes#enrol/relationship)
     * [Configuração do plugin](Configuracao-dos-Componentes#configuração-do-plugin)
     * [Método de inscrição no Curso](Configuracao-dos-Componentes#método-de-inscrição-no-curso)
+* [Patch de LTI para passar papéis](#Patch-de-LTI-para-passar-papéis)
 * [Liberação de serviços do Moodle](#liberação-de-serviços-do-moodle)
   + [Habilitar web services](#habilitar-web-services)
   + [Ativar protocolos para web service](#ativar-protocolos-para-web-service)
@@ -57,6 +58,21 @@ git submodule add https://github.com/UFSC/moodle-local-report_config.git local/r
 git submodule init
 git submodule update
 
+```
+
+## Patch de LTI para passar papéis
+
+Aplicar o Patch de LTI para que os papéis do M oodle seja passados para a 
+ferramenta de TCC 
+
+[Patch LTI para o Moodle 3.0](./arquivos/lti-patch-moodle-3.0.patch)
+[Patch LTI para o Moodle 3.5](./arquivos/lti-patch-moodle-3.5.patch)
+
+```bash
+cd moodle/mod/lti
+git apply --stat ~/Downloads/lti-patch-moodle-3.5.patch 
+git apply --check ~/Downloads/lti-patch-moodle-3.5.patch 
+git apply ~/Downloads/lti-patch-moodle-3.5.patch
 ```
 
 ## Liberação de serviços do Moodle
