@@ -38,7 +38,7 @@ utilizar este material para uma visão geral de cada segmento de utilização.
 ## Conteúdo
 
 * [Funcionalidades](Funcionalidades)
-* Instalação da Ferramenta
+* [Instalação da Ferramenta](Instalacao-da-Ferramenta)
 * [Configuração do Moodle](Configuracao%20do%20Moodle)
   - [Componentes do Moodle para a ferramenta de TCC](Configuracao%20do%20Moodle#componentes-do-moodle-para-a-ferramenta-de-tcc)
   - [Configuração dos Componentes](Configuracao-dos-Componentes)

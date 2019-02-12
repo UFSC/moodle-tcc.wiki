@@ -9,6 +9,7 @@
     * [Habilitar web services](Configuracao%20do%20Moodle#habilitar-web-services)
     * [Ativar protocolos](Configuracao%20do%20Moodle#ativar-protocolos-para-web-service)
     * [Disponibilização](Configuracao%20do%20Moodle#disponibilização-de-um-serviço-específico)
+        * [Configuração Serviço](Configuracao-de-Servico)
     * [Criação de Token](Configuracao%20do%20Moodle#criação-de-token-para-o-web-service)
   * [Configuração LTI](Configuracao%20do%20Moodle#configuração-da-atividade-de-lti)
 * Desenvolvimento Colaborativo

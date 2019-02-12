@@ -18,6 +18,7 @@
   + [Habilitar web services](#habilitar-web-services)
   + [Ativar protocolos para web service](#ativar-protocolos-para-web-service)
   + [Disponibilização de um serviço específico](#disponibilização-de-um-serviço-específico)
+    * [Configuração de Serviço](Configuracao-de-Servico)
   + [Criação de Token para o web service](#criação-de-token-para-o-web-service)
 * [Configuração da atividade de LTI](#configuração-da-atividade-de-lti)
 
@@ -119,7 +120,7 @@ O plugin **local/wstcc** fará a disponibilização da funções descritas abaix
 
 ![TccWebServiceConfiguracaoServicoFuncoes](./img/TccWebServiceConfiguracaoServicoFuncoes.png)
 
-* [Configuração de Serviço](Configuracao-de-Servico)
+#### [Configuração de Serviço](Configuracao-de-Servico)
 
 Após a criação e vinculação do [papel](configuracao-de-servico#criação-de-papel-para-web-service) ao [usuário](configuracao-de-servico#criação-de-usuário-para-web-service) para 
 web service da Ferramenta de TCC, deve-se informar o usuário a ser autorizado para o acesso ao web service de TCC.   
