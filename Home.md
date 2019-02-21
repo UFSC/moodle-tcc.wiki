@@ -47,6 +47,7 @@ utilizar este material para uma visão geral de cada segmento de utilização.
     * [Habilitar web services](Configuracao%20do%20Moodle#habilitar-web-services)
     * [Ativar protocolos para web service](Configuracao%20do%20Moodle#ativar-protocolos-para-web-service)
     * [Disponibilização de um serviço específico](Configuracao%20do%20Moodle#disponibilização-de-um-serviço-específico)
+        * [Configuração de Serviço](Configuracao-de-Servico)
     * [Criação de Token para o web service](Configuracao%20do%20Moodle#criação-de-token-para-o-web-service)
   - [Configuração da atividade de LTI](Configuracao%20do%20Moodle#configuração-da-atividade-de-lti)
 * Desenvolvimento Colaborativo

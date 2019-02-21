@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Funcionalidades](Funcionalidades)
-* Instalação da Ferramenta
+* [Instalação da Ferramenta](Instalacao-da-Ferramenta)
 * [Configuração do Moodle](Configuracao%20do%20Moodle)
   * [Componentes do Moodle](Configuracao%20do%20Moodle#componentes-do-moodle-para-a-ferramenta-de-tcc)
   * [Configuração dos Componentes](Configuracao-dos-Componentes)
