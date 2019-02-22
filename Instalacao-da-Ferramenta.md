@@ -7,26 +7,26 @@ de forma simplificada.
 As instruções para criar esta instância do ambiente está no [repositório da ferramenta de TCC](https://github.com/UFSC/moodle-tcc), 
 disponível no Github.
 
-Após [baixar o repositório da ferramenta de TCC](Baixar-o-repositório-da-ferramenta-de-TCC) na máquina onde será executada a ferramenta,
+Após [baixar o repositório da ferramenta de TCC](#Baixar-o-repositório-da-ferramenta-de-TCC) na máquina onde será executada a ferramenta,
 será necessário executar shell scripts para a geração das Imagens docker. Estas imagens docker
 serão, então, instanciadas para a execução da ferramenta de TCC. No entanto, antes de sua execução,
-[configurações da ferramenta de TCC](Configurar-ferramenta-de-TCC) serão necessárias para o correto funcionamento.
+[configurações da ferramenta de TCC](#Configurar-ferramenta-de-TCC) serão necessárias para o correto funcionamento.
 
 Para o procedimento inicial ficar mais simples, serão instaladas 
-[bases de dados de demonstação](Restaurar-bases-de-dados-de-demonstração),
+[bases de dados de demonstação](#Restaurar-bases-de-dados-de-demonstração),
 onde todas as ligações da ferramenta de TCC com o Moodle já estarão corretamente configuradas. 
 Desta forma será possivel ver o ambiente operacional e replicar para o ambiente de produção 
 posteriormente, bastando apenas ajustes na configuração e redirecionamento de localizações 
 de configurações e base de dados.
 
-O [detalhamento das configuirações da Ferramenta de TCC](Configurar-ferramenta-de-TCC) será necessário para a compreensão
+O [detalhamento das configuirações da Ferramenta de TCC](#configurar-ferramenta-de-TCC) será necessário para a compreensão
 dos dados contidos no ambiente de demonstração e para a correta configuração do ambiente de 
 produção final.
 
-Após [restaurada a base de demonstração](Restaurar-bases-de-dados-de-demonstração) e 
-verificadas as [configurações da ferramenta de tcc](Configurar-ferramenta-de-TCC) 
-poderá ser relizada a [geração das imagems docker](Geração-das-imagens-docker) para sua execução.
-Com as imagens geradas já é possível [executar a ferramenta de TCC](Executar-a-ferramenta-de-TCC) 
+Após [restaurada a base de demonstração](#restaurar-bases-de-dados-de-demonstração) e 
+verificadas as [configurações da ferramenta de tcc](#configurar-ferramenta-de-TCC) 
+poderá ser relizada a [geração das imagems docker](#geração-das-imagens-docker) para sua execução.
+Com as imagens geradas já é possível [executar a ferramenta de TCC](#executar-a-ferramenta-de-tcc) 
 
 ## Instalar docker e docker compose
 
@@ -305,7 +305,7 @@ o usuário e senha para o acesso ao servidor MySQL.
 
 * No arquivo **tcc_config.yml** o valor de `moodle_url` deve conter a url onde o Moodle está 
 instalado e respondendo às requisições. Neste local/url os 
-[dados de demonstração do Moodle](Restaurar-bases-de-dados-de-demonstração) devem ter sido 
+[dados de demonstração do Moodle](#Restaurar-bases-de-dados-de-demonstração) devem ter sido 
 restaurados previamente para o Moodle, para que a demonstração da ferramenta de TCC possa funcionar 
 corretamente. Posteriormente esta url deverá apontar para a versão definitiva do Moodle.
 
