@@ -1,16 +1,18 @@
 # Introdução
 
-Inicialmente será necessaŕio instalar e configurar o [docker](#Instalar-docker-e-docker-compose).
-O Docker será responsável por criar uma instância do ambiente de produção da ferramenta de TCC 
+Inicialmente será necessaário instalar e configurar o [docker](#Instalar-docker-e-docker-compose), 
+que será responsável por criar uma instância do ambiente de produção da ferramenta de TCC 
 de forma simplificada.
 
-As instruções para criar esta instância do ambiente está no [repositório da ferramenta de TCC](https://github.com/UFSC/moodle-tcc), 
+As instruções para criar esta instância do ambiente está no
+[repositório da ferramenta de TCC](https://github.com/UFSC/moodle-tcc),
 disponível no Github.
 
-Após [baixar o repositório da ferramenta de TCC](#Baixar-o-repositório-da-ferramenta-de-TCC) na máquina onde será executada a ferramenta,
-será necessário executar shell scripts para a geração das Imagens docker. Estas imagens docker
-serão, então, instanciadas para a execução da ferramenta de TCC. No entanto, antes de sua execução,
-[configurações da ferramenta de TCC](#Configurar-ferramenta-de-TCC) serão necessárias para o correto funcionamento.
+Após [baixar o repositório da ferramenta de TCC](#Baixar-o-repositório-da-ferramenta-de-TCC) 
+na máquina onde será executada a ferramenta, será necessário executar shell scripts para a geração 
+das Imagens docker. Estas imagens docker serão, então, instanciadas para a execução da ferramenta 
+de TCC. No entanto, antes de sua execução, [configurações da ferramenta de TCC](#Configurar-ferramenta-de-TCC) 
+serão necessárias para o correto funcionamento.
 
 Para o procedimento inicial ficar mais simples, serão instaladas 
 [bases de dados de demonstação](#Restaurar-bases-de-dados-de-demonstração),
@@ -19,7 +21,7 @@ Desta forma será possivel ver o ambiente operacional e replicar para o ambiente
 posteriormente, bastando apenas ajustes na configuração e redirecionamento de localizações 
 de configurações e base de dados.
 
-O [detalhamento das configuirações da Ferramenta de TCC](#configurar-ferramenta-de-TCC) será necessário para a compreensão
+O [detalhamento das configuirações da Ferramenta de TCC](#detalhes-das-tabelas) será necessário para a compreensão
 dos dados contidos no ambiente de demonstração e para a correta configuração do ambiente de 
 produção final.
 
@@ -73,8 +75,8 @@ Se ainda assim o problema persistir, faça logout e login novamente para atualiz
 
 ### Liberar espaço em disco
 
-Após algum tempo de uso, o Docker mantém arquivos que podem ser apagados para liberação de espaço em disco. 
-Para remover imagens, contâiners e volumes não utilizados:
+Após algum tempo de uso, o Docker mantém arquivos que podem ser apagados para liberação de 
+espaço em disco. Para remover imagens, contâiners e volumes não utilizados:
 
 ```bash
 docker images --no-trunc | grep '<none>' | awk '{ print $3 }' | xargs -r docker rmi
@@ -101,13 +103,13 @@ ferramenta de TCC.
 * [Backup do Moodle 3.5 de demonstração](./arquivos/moodle_35_tcc.sql)
 * [Backup da ferramenta de TCC de demonstração](./arquivos/tcc_github.sql)
 
-Para as configurações existentes o nome da base de dados para a ferramenta de TCC deve ser `tcc_github`.
-O nome desta base de dados pode ser alterada, para isso o arquivo `./config/database.yml` 
-deve ser alterado, na variável `database` para conter o novo nome, se for necessário.
+Para as configurações existentes o nome da base de dados para a ferramenta de
+TCC deve ser `tcc_github`. O nome desta base de dados pode ser alterada, para
+isso o arquivo `./config/database.yml` deve ser alterado, na variável `database`
+para conter o novo nome, se for necessário.
 
 O arquivo de [backup da ferramenta de TCC de demonstração](./arquivos/tcc_github.sql) 
 deve ser restaurado no database `tcc_github` antes que a imagem docker seja executada.
-
 
 ## Configurar ferramenta de TCC
 
@@ -116,7 +118,8 @@ deve ser restaurado no database `tcc_github` antes que a imagem docker seja exec
 #### Passo 1
 
 Criar uma configuração de vhost no nginx. Existe um exemplo desta 
-configuração no repositório: https://github.com/UFSC/moodle-tcc/blob/TCC_2_8_1/docker/staging_passenger/config/nginx-app-local.conf
+configuração no repositório:
+https://github.com/UFSC/moodle-tcc/blob/TCC_2_8_1/docker/staging_passenger/config/nginx-app-local.conf
 
 Este passo configura o proxy nginx com chaves de segurança para acesso via https.
 
