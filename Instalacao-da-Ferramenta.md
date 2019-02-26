@@ -132,6 +132,11 @@ No entanto a comunicação entre o proxy nginx e o container onde estará rodand
 ferramenta de TCC será realizada via http normal, pois a segurança das chaves será 
 feita no proxy nginx antes da chamada do container.
 
+Havendo a necessidade de troca de chaves, para a chave definitiva do site a ser utilizado,
+deve-se sobrepor os arquivos `docker/staging_passenger/config/cert.crt` e
+`docker/staging_passenger/config/cert.key` antes da geração da imagem, pois estes
+arquivos serão utilizados dentro do docker.
+
 O arquivo de configuração do vhost para o proxy nginx da ferramenta de TCC pode ser 
 copiado do arquivo `docker/staging_passenger/config/nginx-app-local.conf` para o diretório 
 de configurações do nginx, conforme comandos a seguir:
