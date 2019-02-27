@@ -166,7 +166,7 @@ este arquivo não existe no repositório, pois ele é transitório. Um exemplo p
 do arquivo `docker/.env.example`
 
 ```bash
-cp docker/.env.example docker .env
+cp docker/.env.example docker/.env
 ```
 
 As sequintres variáveis poderão ser inicializadas:
