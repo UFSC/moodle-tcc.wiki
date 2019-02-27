@@ -104,6 +104,22 @@ ferramenta de TCC.
 * [Backup do Moodle 3.6 de demonstração](./arquivos/moodle_36_tcc.sql)
 * [Backup da ferramenta de TCC de demonstração](./arquivos/tcc_github.sql)
 
+Os usuários pré-cadastrados são:
+
+| Nome | Login | Senha | E-mail |
+|------|-------|-------|--------|
+| Admin | Admin | Admin#123 | admintcc@gmail.com |
+| Aluno A | aluno.a | Alunoa#0 | alunoa@gmail.com |
+| Aluno B | aluno.b | Alunob#0	| alunob@gmail.com |
+| Aluno C | aluno.c | Alunoc#0	| alunoc@gmail.com |
+| Aluno D | aluno.d | Alunod#0	| alunod@gmail.com |
+| Coordenador AVEA | coord.avea | Coordavea#0 | coordavea@gmail.com |
+| Coordenador Tutoria | coord.tutoria | Coordtutoria#0 | coordtutoria@gmail.com |
+| Orientador E | orientador.e | Orientadore#0 | orientadore@gmail.com |
+| Orientador F | orientador.f | Orientadorf#0 | orientadorf@gmail.com |
+| Tutor G | tutor.g | Tutorg#0 | tutorg@gmail.com |
+| Tutor H | tutor.h | Tutorh#0 | tutorh@gmail.com |
+
 Para as configurações existentes o nome da base de dados para a ferramenta de
 TCC deve ser `tcc_github`. O nome desta base de dados pode ser alterada, para
 isso o arquivo `./config/database.yml` deve ser alterado, na variável `database`
