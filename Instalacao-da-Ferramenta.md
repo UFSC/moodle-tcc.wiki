@@ -101,6 +101,7 @@ Dados de demonstração foram preparados para facilitar a configuração e execu
 ferramenta de TCC.     
 
 * [Backup do Moodle 3.5 de demonstração](./arquivos/moodle_35_tcc.sql)
+* [Backup do Moodle 3.6 de demonstração](./arquivos/moodle_36_tcc.sql)
 * [Backup da ferramenta de TCC de demonstração](./arquivos/tcc_github.sql)
 
 Para as configurações existentes o nome da base de dados para a ferramenta de

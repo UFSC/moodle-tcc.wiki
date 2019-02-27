@@ -22,6 +22,17 @@
   + [Criação de Token para o web service](#criação-de-token-para-o-web-service)
 * [Configuração da atividade de LTI](#configuração-da-atividade-de-lti)
 
+## Restaurar bases de dados de demonstração
+
+Dados de demonstração foram preparados para facilitar a configuração e execução inicial do
+do Moodle já vinculado com ferramenta de TCC.
+
+* [Backup do Moodle 3.5 de demonstração](./arquivos/moodle_35_tcc.sql)
+* [Backup do Moodle 3.6 de demonstração](./arquivos/moodle_36_tcc.sql)
+
+As informações a seguir servirão como explicação detalhada para
+configurações específicas e alteração quando necessário.
+
 ## Componentes do Moodle para a ferramenta de TCC
 
 Para o funcionamento de ferramenta de TCC no ambiente Moodle os seguintes componentes devem ser instalados:
@@ -70,6 +81,7 @@ Patches disponíveis:
 
 * [Patch LTI para o Moodle 3.0](./arquivos/lti-patch-moodle-3.0.patch)
 * [Patch LTI para o Moodle 3.5](./arquivos/lti-patch-moodle-3.5.patch)
+* [Patch LTI para o Moodle 3.6](./arquivos/lti-patch-moodle-3.5.patch)
 
 ```bash
 cd moodle/mod/lti
