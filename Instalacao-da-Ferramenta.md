@@ -157,7 +157,33 @@ sudo ln -s /etc/nginx/sites-available/tcc-docker.conf /etc/nginx/sites-enabled/t
 sudo service nginx restart
 ```
 
-#### Passo 2 
+#### Passo 2
+
+Variáveis de ambiente deverão ser configuradas para o sistema.
+
+Estas variáveis de ambiente estarão localizadas no arquivo `docker/.env`. No entanto 
+este arquivo não existe no repositório, pois ele é transitório. Um exemplo pode ser copiado 
+do arquivo `docker/.env.example`
+
+```bash
+cp docker/.env.example docker .env
+```
+
+As sequintres variáveis poderão ser inicializadas:
+
+| Nome (variável) | Padrão | Descrição |
+| --- | --- | --- |
+| DB_USERNAME | root | Nome do usuário do banco de dados |
+| DB_PASSWORD | root | Senha do usuário do banco de dados |
+| DB_DATABASENAME | tcc_github | Nome do banco de dados |
+| DB_HOST_IP | homologacao-database | Host ou IP da localização do banco de dados. Esta variável será inicializada no arquivo `docker/docker-compose.staging_passenger.yml` na seção `web_stg_passenger / extra_hosts` |
+| DB_PORT | 3306 | Porta da máquina onde o banco de dados será acessado |
+| RAILS_ENV | production | Nome do ambiente (contexto) em que o sistema será executado |
+
+Após a cópia das variáveis de ambiente exemplo, os valores definitivos devem ser alterados, 
+contemplando os valores reais do sistema.
+
+#### Passo 3
 
 **(Passo opcional)**
 
@@ -174,7 +200,7 @@ Deve-se editar o arquivo /etc/hosts e adicionar a linha a seguir:
 
 Onde `192.168.1.8` deverá ser o IP da máquina onde está rodando o docker da ferramenta de TCC
 
-#### Passo 3
+#### Passo 4
 
 **(Passo opcional)**
 
