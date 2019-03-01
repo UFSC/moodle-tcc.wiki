@@ -1,6 +1,6 @@
 # Introdução
 
-Inicialmente será necessaário instalar e configurar o [docker](#Instalar-docker-e-docker-compose), 
+Inicialmente será necessário instalar e configurar o [docker](#Instalar-docker-e-docker-compose),
 que será responsável por criar uma instância do ambiente de produção da ferramenta de TCC 
 de forma simplificada.
 
@@ -265,6 +265,16 @@ não possuem interface de edição durante a execução da ferramenta. As tabela
 As outras tabelas e configurações poderão ser realizadas via interface, 
 durante a execução da ferramenta.
 
+**Importante:** O arquivo `/db/seed.rb` é utilizado para a inicialização do banco de dados,
+isto é, sempre será executado durante a incialização da aplicação para manter a integridade
+dos dados. Desta forma um dado inserido neste arquivo, para a inicialização do banco
+de dados, deverá ser alterado também por este arquivo, caso contrário toda a alteração
+realizada diretamente no banco de dados será perdida e sobreposta com as informações
+deste arquivo. Inicialmente os dados de demonstração foram inseridos neste arquivo para
+exemplificar seu funcionamento. Deve-se verificar se a URL do moodle (atividade LTI do TCC)
+per manece a mesma, caso mude, o arquivo também deve ser alterado e não somente a
+base de dados.
+
 #### tcc_definition
 
 Esta tabela conterá a ligação com o Moodle e a qual atividade do curso cada turma 
@@ -369,7 +379,7 @@ cd moodle-tcc-tool
 cd docker
 ```
 
-Para que a instãncia do ambiente de produção possa ser executada será necessário 
+Para que a instância do ambiente de produção possa ser executada, será necessário
 gerar a _imagem_ deste ambiente:
 
 ```bash
@@ -382,8 +392,8 @@ intermediárias e final necessárias para o ambiente de produção para a ferram
   
 ## Executar a ferramenta de TCC
 
-Dentro do diretório `moodle-tcc-tool/docker` executar o camndo a seguir 
-para executar o teste de execução da ferramenta de TCC.
+Dentro do diretório `moodle-tcc-tool/docker` executar o comando a seguir
+para executar a ferramenta de TCC.
  
 ```bash
 ./stg_up.sh
@@ -395,7 +405,7 @@ No camando apresentado anteriormente, assim que o computador for reiniciado, o
 serviço da ferramenta de TCC não será reiniciado, até que o comando seja 
 executado novamente.
 
-Para que o serviço seja sempre, mesmo que o computador seja reiniciado, então
+Para que o serviço seja sempre inicializado, mesmo que o computador seja reiniciado,
 o comando a seguir deve ser executado:
 
 ```bash

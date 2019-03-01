@@ -2839,7 +2839,7 @@ CREATE TABLE `course` (
 
 LOCK TABLES `course` WRITE;
 /*!40000 ALTER TABLE `course` DISABLE KEYS */;
-INSERT INTO `course` VALUES (1,0,1,'Moodle 35 TCC','Moodle35TCC','','',0,'site',1,3,0,0,0,0,0,0,1,1,0,0,0,'','','',1544111987,1544112485,0,0,0,1551292293),(2,7,70001,'Teste de TCC','TesteTCC','','',1,'topics',1,5,1544148000,1575684000,0,0,0,0,1,1,0,0,0,'','','',1544117747,1549625990,0,1,0,1551292293);
+INSERT INTO `course` VALUES (1,0,1,'Moodle 36 TCC','Moodle36TCC','','',0,'site',1,3,0,0,0,0,0,0,1,1,0,0,0,'','','',1544111987,1544112485,0,0,0,1551292293),(2,7,70001,'Teste de TCC','TesteTCC','','',1,'topics',1,5,1544148000,1575684000,0,0,0,0,1,1,0,0,0,'','','',1544117747,1549625990,0,1,0,1551292293);
 /*!40000 ALTER TABLE `course` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -13185,7 +13185,7 @@ UNLOCK TABLES;
 -- Dump completed on 2019-02-27 15:35:25
 -- MySQL dump 10.13  Distrib 5.7.25, for Linux (x86_64)
 --
--- Host: 150.162.9.144    Database: moodle_35_tcc
+-- Host: 150.162.9.144    Database: moodle_36_tcc
 -- ------------------------------------------------------
 -- Server version	5.6.43
 
